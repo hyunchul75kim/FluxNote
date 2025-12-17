@@ -1,0 +1,108 @@
+.note-editor {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.note-editor-header {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #e0e0e0;
+  background: rgba(255, 255, 255, 0.98);
+}
+
+.note-editor-meta {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.note-editor-date {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.note-editor-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  overflow: hidden;
+}
+
+.note-editor-title-input {
+  width: 100%;
+  font-size: 2rem;
+  font-weight: 600;
+  border: none;
+  outline: none;
+  padding: 0.5rem 0;
+  margin-bottom: 1.5rem;
+  color: #333;
+  background: transparent;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.note-editor-title-input:focus {
+  border-bottom-color: #667eea;
+}
+
+.note-editor-title-input::placeholder {
+  color: #bbb;
+}
+
+.note-editor-content-textarea {
+  flex: 1;
+  width: 100%;
+  font-size: 1rem;
+  line-height: 1.6;
+  border: none;
+  outline: none;
+  resize: none;
+  color: #333;
+  background: transparent;
+  font-family: inherit;
+  padding: 0;
+}
+
+.note-editor-content-textarea::placeholder {
+  color: #bbb;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .note-editor-header {
+    padding: 1rem;
+  }
+
+  .note-editor-content {
+    padding: 1.5rem;
+  }
+
+  .note-editor-title-input {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .note-editor-header {
+    padding: 0.75rem;
+  }
+
+  .note-editor-content {
+    padding: 1rem;
+  }
+
+  .note-editor-title-input {
+    font-size: 1.25rem;
+  }
+
+  .note-editor-meta {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+
+
