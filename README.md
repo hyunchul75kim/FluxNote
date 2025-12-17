@@ -47,3 +47,4 @@ src/
   ├── index.js              # 진입점
   └── index.css
 ```
+내용 추가
